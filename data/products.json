@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1a2b3c4d",
+    "name": "Minimal T-Shirt",
+    "slug": "minimal-t-shirt",
+    "description": "A comfortable minimal cotton tee.",
+    "price": 9.99,
+    "category": "clothing",
+    "inventory": 24,
+    "lastUpdated": "2025-11-01T10:00:00.000Z"
+  },
+  {
+    "id": "2b3c4d5e",
+    "name": "Classic Mug",
+    "slug": "classic-mug",
+    "description": "Ceramic mug for coffee lovers.",
+    "price": 6.5,
+    "category": "home",
+    "inventory": 50,
+    "lastUpdated": "2025-11-02T09:30:00.000Z"
+  },
+  {
+    "id": "3c4d5e6f",
+    "name": "Notebook",
+    "slug": "notebook",
+    "description": "A5 ruled notebook for notes and journaling.",
+    "price": 4.99,
+    "category": "stationery",
+    "inventory": 12,
+    "lastUpdated": "2025-11-03T08:20:00.000Z"
+  },
+  {
+    "id": "f5865d48-57e2-4df2-9aaa-c2caf926e092",
+    "name": "free",
+    "slug": "dfasdfasfasfdas",
+    "description": "fasdfasfsadf",
+    "price": 0,
+    "category": "mug",
+    "inventory": 1,
+    "lastUpdated": "2025-11-04T05:22:08.532Z"
+  }
+]
