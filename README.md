@@ -1,5 +1,5 @@
 # 🛍️ Next.js E-Commerce Mini Project
-**Author:** Your Name  
+**Author:** Nikhil  
 **Date:** 4 November 2025  
 
 ---
