@@ -21,3 +21,5 @@ npm run dev
 | Admin Panel | `/pages/admin.js` | **Client-Side Rendering (CSR)** | Only admin needs live edit/fetch capabilities. |
 | API Routes | `/pages/api/products/...` | **Server-Side API (Node/Express style)** | Handles CRUD operations with MongoDB. |
 
+Name: Nikhil Kohli
+Date: 4 November 2025
